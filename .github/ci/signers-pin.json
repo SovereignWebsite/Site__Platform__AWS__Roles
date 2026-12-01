@@ -1,0 +1,6 @@
+{
+  "about": "Only these agents' keys may sign what this site deploys (.github/ci/signers.mjs). Written by SovereignWebsite__IaC Org apply from the site's request (signers_only); change it only with the owner's word, in a commit signed by a key it names.",
+  "agents": [
+    "aws.a@SovereignWebsite.dinis"
+  ]
+}
